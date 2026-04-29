@@ -4,4 +4,4 @@
 
 - Find appropriate tech stack
 - Build architecture plan
-- 
+- invlolve potential stakeholders
